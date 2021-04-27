@@ -1,0 +1,10 @@
+En esta sección encontrará el enlace directo al atraso en jira, donde encontrará
+
+* Lista de características identificadas e historias de usuario de la especificación.
+* Distribución de historias de usuarios.
+* Plan de iteraciones que agrupan cada bloque de historias de usuarios verás desarrollo incremental
+* Descomposición de cada historia de usuario en tareas.
+
+[Jira admin project](https://ceengineer.atlassian.net/jira/software/projects/IDP1/boards/1/backlog)
+
+[Doxygen]()
