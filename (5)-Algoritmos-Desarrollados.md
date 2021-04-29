@@ -1,17 +1,18 @@
-## > [**jsonFromLoggedIn**](https://github.com/Santamix728/ITCR.DatosII.ProyectoI/blob/e9bbff540b47e122a1abe4d9dffee3430f4596eb/Server/serverSends.cpp#L71), This function is a developed algorithm which consists of taking a json object previously entered by the client and converting it into a string usable for insertion into the memory block and display.
+## > [**jsonFromLoggedIn**](https://github.com/Santamix728/ITCR.DatosII.ProyectoI/blob/e9bbff540b47e122a1abe4d9dffee3430f4596eb/Server/serverSends.cpp#L71), Esta función es un algoritmo desarrollado que consiste en tomar un objeto json previamente ingresado por el cliente y convertirlo en una cadena utilizable para su inserción en el bloque de memoria y visualización.
 
 
 ***
 ## > [**expectFunctionDefinition**](https://github.com/Santamix728/ITCR.DatosII.ProyectoI/blob/e9bbff540b47e122a1abe4d9dffee3430f4596eb/Client/Interpreter/Interpreter.cpp#L25)
-It performs a function implementing backtracking, what it does is to search if it has a type, if it has a type, then it looks for a name, if it finds it, it looks for an operator and provides the function.
+Realiza una función implementando backtracking, lo que hace es buscar si tiene un tipo, si tiene un tipo, luego busca un nombre, si lo encuentra busca un operador y da la función.
 
 
 ***
 
 ## > [**Parse**](https://github.com/Santamix728/ITCR.DatosII.ProyectoI/blob/e9bbff540b47e122a1abe4d9dffee3430f4596eb/Client/Tokens/Tokenizer.cpp#L8)
-Function that goes through the characters of the document, making a comparison if it is a possible token of those that have been previously defined.
+Función que recorre los caracteres del documento, haciendo una comparación si es un posible token de los que se han definido previamente.
 ***
 
 
-## > [**SendMessage**](https://github.com/Santamix728/ITCR.DatosII.ProyectoI/blob/e9bbff540b47e122a1abe4d9dffee3430f4596eb/Client/widget.cpp#L70) This algorithm opens the previously written document with the GUI editor and converts it into readable data (tokens) for the recognition process using algorithms such as expectFunctionDefinition> 
+## > [**SendMessage**](https://github.com/Santamix728/ITCR.DatosII.ProyectoI/blob/e9bbff540b47e122a1abe4d9dffee3430f4596eb/Client/widget.cpp#L70) 
+Este algoritmo abre el documento escrito previamente con el editor de GUI y lo convierte en datos legibles (tokens) para el proceso de reconocimiento utilizando algoritmos como waitFunctionDefinition>
 ***
