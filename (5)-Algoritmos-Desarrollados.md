@@ -1,4 +1,6 @@
-## [**jsonFromLoggedIn**](https://github.com/Santamix728/ITCR.DatosII.ProyectoI/blob/e9bbff540b47e122a1abe4d9dffee3430f4596eb/Server/serverSends.cpp#L71) Esta función es un algoritmo que consiste en tomar un objeto json previamente ingresado por el cliente y convertirlo en una cadena utilizable para su inserción en el bloque de memoria y visualización.
+***
+## [**jsonFromLoggedIn**](https://github.com/Santamix728/ITCR.DatosII.ProyectoI/blob/e9bbff540b47e122a1abe4d9dffee3430f4596eb/Server/serverSends.cpp#L71) 
+Esta función es un algoritmo que consiste en tomar un objeto json previamente ingresado por el cliente y convertirlo en una cadena utilizable para su inserción en el bloque de memoria y visualización.
 
 
 ***
